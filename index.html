@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>World University Mechanical Club (WUMC)</title>
-  <meta name="description" content="Official website of World University Mechanical Club — Committees, Events Photo & Video Archive, and Contact." />
+  <meta name="description" content="Official website of World University Mechanical Club — Recent Events, Committees, Teachers, Alumni Board, and Contact." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -27,6 +27,8 @@
         <a href="#home" class="nav-link active" data-nav="home">Home</a>
         <a href="#committee" class="nav-link" data-nav="committee">Committee</a>
         <a href="#events" class="nav-link" data-nav="events">Events</a>
+        <a href="#teachers" class="nav-link" data-nav="teachers">Teachers</a>
+        <a href="#alumni" class="nav-link" data-nav="alumni">Alumni</a>
         <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
         <button type="button" class="btn btn-sm btn-accent" id="openAdminBtn">
           <span id="adminBtnLabel">Admin Panel</span>
@@ -48,51 +50,60 @@
               Empowering mechanical engineering students through robotics, CAD workshops, industrial tours, and hands-on innovation.
             </p>
             <div class="hero-actions">
-              <a href="#committee" class="btn btn-primary" data-nav="committee">Meet the Committee</a>
-              <a href="#events" class="btn btn-outline" data-nav="events">Events &amp; Archive</a>
+              <a href="#events" class="btn btn-primary" data-nav="events">Events &amp; Archive</a>
+              <a href="#committee" class="btn btn-outline" data-nav="committee">Committee &amp; Members</a>
+              <a href="#alumni" class="btn btn-outline" data-nav="alumni">Alumni Board</a>
             </div>
           </div>
           <div class="hero-stats" id="heroStats"></div>
         </div>
       </div>
 
+      <!-- Recent Events Displayed Prominently First on Home Page -->
       <div class="container content-block">
+        <div class="section-head row-between wrap-gap">
+          <div>
+            <h2>Recent Club Events</h2>
+            <p class="muted-text">Our latest workshops, expos, and mechanical engineering activities.</p>
+          </div>
+          <a href="#events" class="text-link" data-nav="events">View All Event Archives →</a>
+        </div>
+        <div class="cards-grid two-col" id="homeRecentEvents"></div>
+      </div>
+
+      <div class="container content-block" style="padding-top: 0.5rem;">
         <div class="section-head">
           <h2 id="aboutTitle">About Our Club</h2>
         </div>
         <p class="lead-text" id="aboutText"></p>
         <div class="cards-grid three-col" id="highlightsGrid"></div>
       </div>
-
-      <div class="container content-block">
-        <div class="section-head row-between">
-          <h2>Recent Events</h2>
-          <a href="#events" class="text-link" data-nav="events">View All Archives →</a>
-        </div>
-        <div class="cards-grid two-col" id="homeRecentEvents"></div>
-      </div>
     </section>
 
-    <!-- COMMITTEE SECTION -->
+    <!-- COMMITTEE & GENERAL MEMBERS SECTION -->
     <section id="committee" class="page-section">
       <div class="container content-block">
         <div class="section-head row-between wrap-gap">
           <div>
-            <h2>Executive Committee</h2>
-            <p class="muted-text">Browse current and past/future committee members organized by year folder.</p>
+            <h2>Committee &amp; General Members</h2>
+            <p class="muted-text">Browse Executive Committee sessions (2025–2026, 2026–2027, and future sessions) and Official General Members.</p>
           </div>
           <div class="search-box">
-            <input type="search" id="committeeSearch" placeholder="Search name or position..." aria-label="Search committee members" />
+            <input type="search" id="committeeSearch" placeholder="Search name, position, or team..." aria-label="Search committee members" />
           </div>
         </div>
 
         <div class="year-tabs-bar">
-          <div class="year-tabs" id="committeeYearTabs" role="tablist" aria-label="Committee Years"></div>
-          <span class="folder-badge" id="committeeFolderBadge">Folder: assets/committees/2026</span>
+          <div class="year-tabs" id="committeeYearTabs" role="tablist" aria-label="Committee Sessions and General Members"></div>
+          <span class="folder-badge" id="committeeFolderBadge">Folder: assets/committees/2026-2027</span>
         </div>
 
-        <h3 class="sub-heading" id="committeeTitleHeading">Executive Committee 2026</h3>
-        <div class="cards-grid three-col" id="committeeGrid"></div>
+        <div class="year-tabs-bar hidden" id="committeeDeptBar">
+          <div class="year-tabs" id="committeeDeptTabs" role="tablist" aria-label="Committee Departments"></div>
+        </div>
+
+        <h3 class="sub-heading" id="committeeTitleHeading">Executive Committee 2026–2027</h3>
+        <div id="committeeSectionsWrap"></div>
       </div>
     </section>
 
@@ -114,6 +125,75 @@
         </div>
 
         <div class="cards-grid two-col" id="eventsGrid"></div>
+      </div>
+    </section>
+
+    <!-- MECHANICAL DEPARTMENT TEACHERS SECTION -->
+    <section id="teachers" class="page-section">
+      <div class="container content-block">
+        <div class="section-head row-between wrap-gap">
+          <div>
+            <h2 id="teachersTitle">Mechanical Department Teachers</h2>
+            <p class="muted-text">Faculty members and club advisors of the Department of Mechanical Engineering.</p>
+          </div>
+          <div class="search-box">
+            <input type="search" id="teacherSearch" placeholder="Search teacher or specialization..." aria-label="Search teachers" />
+          </div>
+        </div>
+        <div class="year-tabs-bar">
+          <span class="folder-badge" id="teachersFolderBadge">Folder: assets/teachers</span>
+        </div>
+        <div class="cards-grid three-col" id="teachersGrid"></div>
+      </div>
+    </section>
+
+    <!-- ALUMNI & INTERACTIVE TEXTBOX SECTION -->
+    <section id="alumni" class="page-section">
+      <div class="container content-block">
+        <div class="section-head row-between wrap-gap">
+          <div>
+            <h2 id="alumniTitle">Mechanical Engineering Alumni</h2>
+            <p class="muted-text">Graduates from the Department of Mechanical Engineering and an open discussion board to connect and reply.</p>
+          </div>
+          <div class="search-box">
+            <input type="search" id="alumniSearch" placeholder="Search alumni, batch, or company..." aria-label="Search alumni" />
+          </div>
+        </div>
+
+        <div class="year-tabs-bar">
+          <span class="folder-badge" id="alumniFolderBadge">Folder: assets/alumni</span>
+        </div>
+
+        <div class="cards-grid three-col" id="alumniGrid"></div>
+
+        <!-- Alumni Interactive Textbox & Reply Board -->
+        <div class="alumni-board-wrap">
+          <div class="section-head">
+            <h3>Alumni Textbox &amp; Discussion Board</h3>
+            <p class="muted-text">Anyone can post a message or reply directly to connect with Mechanical Engineering alumni and students.</p>
+          </div>
+
+          <div class="contact-layout">
+            <form class="card form-card" id="alumniPostForm">
+              <h4>Write a Message</h4>
+              <div class="form-group">
+                <label for="alPostAuthor">Your Name</label>
+                <input type="text" id="alPostAuthor" required placeholder="e.g. Tanvir Ahmed" />
+              </div>
+              <div class="form-group">
+                <label for="alPostBatch">Batch / Role</label>
+                <input type="text" id="alPostBatch" required placeholder="e.g. ME Batch 50 / Alumni / Student" />
+              </div>
+              <div class="form-group">
+                <label for="alPostMessage">Message</label>
+                <textarea id="alPostMessage" rows="3" required placeholder="Ask a question, share an update, or greet alumni..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Post Message</button>
+            </form>
+
+            <div class="alumni-feed" id="alumniDiscussionFeed"></div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -230,8 +310,10 @@
         <!-- Admin Dashboard -->
         <div id="adminDashboardView" class="hidden">
           <div class="admin-tabs" id="adminTabs">
-            <button type="button" class="admin-tab active" data-admin-tab="committees">Committees</button>
+            <button type="button" class="admin-tab active" data-admin-tab="committees">Committees &amp; General</button>
             <button type="button" class="admin-tab" data-admin-tab="events">Events &amp; Media</button>
+            <button type="button" class="admin-tab" data-admin-tab="teachers">Teachers</button>
+            <button type="button" class="admin-tab" data-admin-tab="alumni">Alumni &amp; Board</button>
             <button type="button" class="admin-tab super-only" data-admin-tab="home">Home Page</button>
             <button type="button" class="admin-tab super-only" data-admin-tab="contact">Contact &amp; Inbox</button>
             <button type="button" class="admin-tab super-only" data-admin-tab="users">Users &amp; Roles</button>
@@ -255,6 +337,8 @@
         <a href="#home" data-nav="home">Home</a>
         <a href="#committee" data-nav="committee">Committee</a>
         <a href="#events" data-nav="events">Events</a>
+        <a href="#teachers" data-nav="teachers">Teachers</a>
+        <a href="#alumni" data-nav="alumni">Alumni</a>
         <a href="#contact" data-nav="contact">Contact</a>
       </div>
     </div>

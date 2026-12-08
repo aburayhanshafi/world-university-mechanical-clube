@@ -6,6 +6,15 @@
   const LOCAL_GH_KEY = "wumc_github_config";
   const SESSION_USER_KEY = "wumc_session_user";
 
+  const DEFAULT_TEAM_TEMPLATES = [
+    { name: "Secretarial Board", slug: "secretarial-board" },
+    { name: "Technical Team", slug: "technical-team" },
+    { name: "CAD Team", slug: "cad-team" },
+    { name: "Event Management Team", slug: "event-management-team" },
+    { name: "Sports Team", slug: "sports-team" },
+    { name: "Public Relation Team", slug: "public-relation-team" }
+  ];
+
   // Embedded fallback so the site works even when opened directly via file://
   const DEFAULT_SITE_DATA = {
     club: {
@@ -43,29 +52,318 @@
     },
     committees: [
       {
-        year: "2026",
-        title: "Executive Committee 2026",
-        folder: "assets/committees/2026",
-        members: [
+        year: "2026-2027",
+        title: "Executive Committee 2026–2027",
+        folder: "assets/committees/2026-2027",
+        departments: [
           {
-            id: "m-2026-1",
-            name: "Arafat Rahman",
-            position: "President",
-            phone: "+880 1700-000001",
-            email: "president@wumc.edu.bd",
-            photo: "assets/committees/2026/president.svg"
+            id: "dept-secretarial-2627",
+            name: "Secretarial Board",
+            slug: "secretarial-board",
+            folder: "assets/committees/2026-2027/secretarial-board",
+            members: [
+              {
+                id: "m-2627-sb-1",
+                name: "Arafat Rahman",
+                position: "President",
+                phone: "+880 1700-100001",
+                email: "president@wumc.edu.bd",
+                photo: "assets/committees/2026-2027/secretarial-board/member-demo.svg"
+              },
+              {
+                id: "m-2627-sb-2",
+                name: "Nusrat Hossain",
+                position: "General Secretary",
+                phone: "+880 1700-100002",
+                email: "secretary@wumc.edu.bd",
+                photo: "assets/committees/2026-2027/secretarial-board/member-demo.svg"
+              }
+            ]
           },
           {
-            id: "m-2026-2",
-            name: "Nusrat Hossain",
-            position: "General Secretary",
-            phone: "+880 1700-000002",
-            email: "secretary@wumc.edu.bd",
-            photo: "assets/committees/2026/secretary.svg"
+            id: "dept-technical-2627",
+            name: "Technical Team",
+            slug: "technical-team",
+            folder: "assets/committees/2026-2027/technical-team",
+            members: [
+              {
+                id: "m-2627-tech-1",
+                name: "Mehedi Hasan",
+                position: "Technical Lead",
+                phone: "+880 1700-100003",
+                email: "technical@wumc.edu.bd",
+                photo: "assets/committees/2026-2027/technical-team/member-demo.svg"
+              }
+            ]
+          },
+          {
+            id: "dept-cad-2627",
+            name: "CAD Team",
+            slug: "cad-team",
+            folder: "assets/committees/2026-2027/cad-team",
+            members: [
+              {
+                id: "m-2627-cad-1",
+                name: "Sadia Afrin",
+                position: "CAD Team Lead",
+                phone: "+880 1700-100004",
+                email: "cad@wumc.edu.bd",
+                photo: "assets/committees/2026-2027/cad-team/member-demo.svg"
+              }
+            ]
+          },
+          {
+            id: "dept-event-2627",
+            name: "Event Management Team",
+            slug: "event-management-team",
+            folder: "assets/committees/2026-2027/event-management-team",
+            members: [
+              {
+                id: "m-2627-ev-1",
+                name: "Rakibul Islam",
+                position: "Event Coordinator",
+                phone: "+880 1700-100005",
+                email: "events@wumc.edu.bd",
+                photo: "assets/committees/2026-2027/event-management-team/member-demo.svg"
+              }
+            ]
+          },
+          {
+            id: "dept-sports-2627",
+            name: "Sports Team",
+            slug: "sports-team",
+            folder: "assets/committees/2026-2027/sports-team",
+            members: [
+              {
+                id: "m-2627-sp-1",
+                name: "Tariqul Alam",
+                position: "Sports Secretary",
+                phone: "+880 1700-100006",
+                email: "sports@wumc.edu.bd",
+                photo: "assets/committees/2026-2027/sports-team/member-demo.svg"
+              }
+            ]
+          },
+          {
+            id: "dept-pr-2627",
+            name: "Public Relation Team",
+            slug: "public-relation-team",
+            folder: "assets/committees/2026-2027/public-relation-team",
+            members: [
+              {
+                id: "m-2627-pr-1",
+                name: "Farhana Akter",
+                position: "Public Relations Lead",
+                phone: "+880 1700-100007",
+                email: "pr@wumc.edu.bd",
+                photo: "assets/committees/2026-2027/public-relation-team/member-demo.svg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        year: "2025-2026",
+        title: "Executive Committee 2025–2026",
+        folder: "assets/committees/2025-2026",
+        departments: [
+          {
+            id: "dept-secretarial-2526",
+            name: "Secretarial Board",
+            slug: "secretarial-board",
+            folder: "assets/committees/2025-2026/secretarial-board",
+            members: [
+              {
+                id: "m-2526-sb-1",
+                name: "Kamrul Hasan",
+                position: "President (2025–2026)",
+                phone: "+880 1700-200001",
+                email: "president2526@wumc.edu.bd",
+                photo: "assets/committees/2025-2026/secretarial-board/member-demo.svg"
+              },
+              {
+                id: "m-2526-sb-2",
+                name: "Tasnim Tabassum",
+                position: "General Secretary (2025–2026)",
+                phone: "+880 1700-200002",
+                email: "secretary2526@wumc.edu.bd",
+                photo: "assets/committees/2025-2026/secretarial-board/member-demo.svg"
+              }
+            ]
+          },
+          {
+            id: "dept-technical-2526",
+            name: "Technical Team",
+            slug: "technical-team",
+            folder: "assets/committees/2025-2026/technical-team",
+            members: [
+              {
+                id: "m-2526-tech-1",
+                name: "Imran Khan",
+                position: "Technical Lead",
+                phone: "+880 1700-200003",
+                email: "tech2526@wumc.edu.bd",
+                photo: "assets/committees/2025-2026/technical-team/member-demo.svg"
+              }
+            ]
+          },
+          {
+            id: "dept-cad-2526",
+            name: "CAD Team",
+            slug: "cad-team",
+            folder: "assets/committees/2025-2026/cad-team",
+            members: [
+              {
+                id: "m-2526-cad-1",
+                name: "Nafisa Chowdhury",
+                position: "CAD Coordinator",
+                phone: "+880 1700-200004",
+                email: "cad2526@wumc.edu.bd",
+                photo: "assets/committees/2025-2026/cad-team/member-demo.svg"
+              }
+            ]
+          },
+          {
+            id: "dept-event-2526",
+            name: "Event Management Team",
+            slug: "event-management-team",
+            folder: "assets/committees/2025-2026/event-management-team",
+            members: [
+              {
+                id: "m-2526-ev-1",
+                name: "Shafiqul Islam",
+                position: "Event Head",
+                phone: "+880 1700-200005",
+                email: "event2526@wumc.edu.bd",
+                photo: "assets/committees/2025-2026/event-management-team/member-demo.svg"
+              }
+            ]
+          },
+          {
+            id: "dept-sports-2526",
+            name: "Sports Team",
+            slug: "sports-team",
+            folder: "assets/committees/2025-2026/sports-team",
+            members: [
+              {
+                id: "m-2526-sp-1",
+                name: "Sabbir Ahmed",
+                position: "Sports Coordinator",
+                phone: "+880 1700-200006",
+                email: "sports2526@wumc.edu.bd",
+                photo: "assets/committees/2025-2026/sports-team/member-demo.svg"
+              }
+            ]
+          },
+          {
+            id: "dept-pr-2526",
+            name: "Public Relation Team",
+            slug: "public-relation-team",
+            folder: "assets/committees/2025-2026/public-relation-team",
+            members: [
+              {
+                id: "m-2526-pr-1",
+                name: "Mahmudul Haque",
+                position: "PR Coordinator",
+                phone: "+880 1700-200007",
+                email: "pr2526@wumc.edu.bd",
+                photo: "assets/committees/2025-2026/public-relation-team/member-demo.svg"
+              }
+            ]
           }
         ]
       }
     ],
+    generalMembers: {
+      title: "Official General Members",
+      folder: "assets/general-members",
+      members: [
+        {
+          id: "gm-1",
+          name: "Tanvir Ahmed",
+          position: "Official General Member (ME Batch 52)",
+          phone: "+880 1700-300001",
+          email: "tanvir.me@wumc.edu.bd",
+          photo: "assets/general-members/member-demo.svg"
+        },
+        {
+          id: "gm-2",
+          name: "Rashedul Karim",
+          position: "Official General Member (ME Batch 53)",
+          phone: "+880 1700-300002",
+          email: "rashedul.me@wumc.edu.bd",
+          photo: "assets/general-members/member-demo.svg"
+        }
+      ]
+    },
+    teachers: {
+      title: "Mechanical Department Teachers",
+      folder: "assets/teachers",
+      members: [
+        {
+          id: "tch-1",
+          name: "Dr. Mahbubur Rahman",
+          designation: "Professor & Head of Department",
+          specialization: "Thermal Engineering & Renewable Energy",
+          phone: "+880 1700-400001",
+          email: "mahbub.me@wumc.edu.bd",
+          photo: "assets/teachers/member-demo.svg"
+        },
+        {
+          id: "tch-2",
+          name: "Engr. Farhana Yasmin",
+          designation: "Assistant Professor & Club Advisor",
+          specialization: "CAD/CAM, Robotics & Manufacturing",
+          phone: "+880 1700-400002",
+          email: "farhana.me@wumc.edu.bd",
+          photo: "assets/teachers/member-demo.svg"
+        }
+      ]
+    },
+    alumni: {
+      title: "Mechanical Engineering Alumni",
+      folder: "assets/alumni",
+      members: [
+        {
+          id: "al-1",
+          name: "Engr. Shakib Al Mahmud",
+          batch: "ME Batch 42 (Graduated 2022)",
+          role: "Senior Mechanical Engineer, Walton Hi-Tech Industries",
+          phone: "+880 1700-500001",
+          email: "shakib.alumni@wumc.edu.bd",
+          photo: "assets/alumni/member-demo.svg"
+        },
+        {
+          id: "al-2",
+          name: "Engr. Nabila Sultana",
+          batch: "ME Batch 44 (Graduated 2024)",
+          role: "Design & CAD Specialist, Apex Industrial Automation",
+          phone: "+880 1700-500002",
+          email: "nabila.alumni@wumc.edu.bd",
+          photo: "assets/alumni/member-demo.svg"
+        }
+      ],
+      discussions: [
+        {
+          id: "al-post-1",
+          author: "Engr. Shakib Al Mahmud",
+          batchOrRole: "ME Batch 42 · Alumni",
+          message:
+            "Proud to see WUMC growing! Current students looking for CAD or manufacturing internship tips can reply right here.",
+          createdAt: "2026-12-01",
+          replies: [
+            {
+              id: "al-rep-1",
+              author: "Arafat Rahman",
+              batchOrRole: "President (2026–2027)",
+              message:
+                "Thank you bhaiya! Our CAD Team would love to arrange a weekend Q&A session with you.",
+              createdAt: "2026-12-02"
+            }
+          ]
+        }
+      ]
+    },
     eventYears: [
       {
         year: "2026",
@@ -139,12 +437,17 @@
   };
 
   let siteData = structuredClone(DEFAULT_SITE_DATA);
-  let activeCommitteeYear = "2026";
+  let activeCommitteeView = "2026-2027"; // session year OR "general-members"
+  let activeDepartmentSlug = "all";
   let activeEventYear = "all";
   let activeAdminTab = "committees";
+  let adminCommitteeMode = "2026-2027"; // session year OR "general-members"
+  let adminSelectedDeptId = null;
   let currentAdminUser = null;
   let editingMemberRef = null;
   let editingEventRef = null;
+  let editingTeacherId = null;
+  let editingAlumniId = null;
   const mediaObjectUrls = new Map();
 
   // ---------- Utilities ----------
@@ -182,6 +485,56 @@
     toast.classList.remove("hidden");
     clearTimeout(showToast._timer);
     showToast._timer = setTimeout(() => toast.classList.add("hidden"), 3200);
+  }
+
+  function createDefaultDepartmentsForSession(sessionYear) {
+    const yrSlug = slugify(sessionYear);
+    return DEFAULT_TEAM_TEMPLATES.map((tpl) => ({
+      id: `dept-${tpl.slug}-${yrSlug}-${Date.now().toString(36).slice(-3)}`,
+      name: tpl.name,
+      slug: tpl.slug,
+      folder: `assets/committees/${yrSlug}/${tpl.slug}`,
+      members: []
+    }));
+  }
+
+  function normalizeSiteData(raw) {
+    const data = raw && typeof raw === "object" ? raw : structuredClone(DEFAULT_SITE_DATA);
+    data.club = data.club || structuredClone(DEFAULT_SITE_DATA.club);
+    data.committees = Array.isArray(data.committees) ? data.committees : [];
+
+    // Upgrade legacy flat-members committee objects seamlessly
+    data.committees = data.committees.map((c) => {
+      if (Array.isArray(c.departments)) return c;
+      const depts = createDefaultDepartmentsForSession(c.year || "2026-2027");
+      if (Array.isArray(c.members) && c.members.length > 0) {
+        depts[0].members = c.members;
+      }
+      return {
+        year: c.year,
+        title: c.title || `Executive Committee ${c.year}`,
+        folder: c.folder || `assets/committees/${slugify(c.year)}`,
+        departments: depts
+      };
+    });
+
+    if (!data.generalMembers) {
+      data.generalMembers = structuredClone(DEFAULT_SITE_DATA.generalMembers);
+    }
+    if (!data.teachers) {
+      data.teachers = structuredClone(DEFAULT_SITE_DATA.teachers);
+    }
+    if (!data.alumni) {
+      data.alumni = structuredClone(DEFAULT_SITE_DATA.alumni);
+    }
+    if (!Array.isArray(data.alumni.discussions)) {
+      data.alumni.discussions = [];
+    }
+    data.eventYears = Array.isArray(data.eventYears) ? data.eventYears : [];
+    data.contact = data.contact || structuredClone(DEFAULT_SITE_DATA.contact);
+    data.users = Array.isArray(data.users) && data.users.length ? data.users : structuredClone(DEFAULT_SITE_DATA.users);
+    data.inquiries = Array.isArray(data.inquiries) ? data.inquiries : [];
+    return data;
   }
 
   // Pure-JS SHA-256 fallback when crypto.subtle is unavailable (e.g. file://)
@@ -405,12 +758,13 @@
     }
 
     const localOverride = await dbGet("kv", "siteData").catch(() => null);
-    siteData = localOverride || remoteData || structuredClone(DEFAULT_SITE_DATA);
+    siteData = normalizeSiteData(localOverride || remoteData || structuredClone(DEFAULT_SITE_DATA));
     await preloadMediaUrls().catch(() => {});
 
     if (siteData.committees.length > 0) {
       const sorted = [...siteData.committees].sort((a, b) => b.year.localeCompare(a.year));
-      activeCommitteeYear = sorted[0].year;
+      activeCommitteeView = sorted[0].year;
+      adminCommitteeMode = sorted[0].year;
     }
 
     const savedUser = sessionStorage.getItem(SESSION_USER_KEY);
@@ -427,7 +781,9 @@
 
   // ---------- Navigation ----------
   function showSection(sectionId) {
-    const valid = ["home", "committee", "events", "contact"].includes(sectionId) ? sectionId : "home";
+    const valid = ["home", "committee", "events", "teachers", "alumni", "contact"].includes(sectionId)
+      ? sectionId
+      : "home";
     document.querySelectorAll(".page-section").forEach((el) => {
       el.classList.toggle("active-section", el.id === valid);
     });
@@ -437,6 +793,34 @@
     $("mainNav").classList.remove("open");
     $("menuToggle").setAttribute("aria-expanded", "false");
     window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  // ---------- Shared Card Builders ----------
+  function renderPersonCardHtml({ photo, name, badge, subtitle, phone, email }) {
+    const src = resolveMediaSrc(photo);
+    const initials = escapeHtml(
+      String(name || "M")
+        .split(/\s+/)
+        .slice(0, 2)
+        .map((p) => p[0] || "")
+        .join("")
+        .toUpperCase() || "M"
+    );
+    return `
+      <article class="card member-card">
+        ${
+          src
+            ? `<img class="member-photo" src="${escapeHtml(src)}" alt="${escapeHtml(name)}" loading="lazy" />`
+            : `<div class="member-photo" style="display:grid;place-items:center;font-weight:700;font-size:1.5rem;color:var(--accent);">${initials}</div>`
+        }
+        <h3 class="member-name">${escapeHtml(name)}</h3>
+        ${badge ? `<span class="member-role">${escapeHtml(badge)}</span>` : ""}
+        ${subtitle ? `<p class="muted-text" style="font-size:0.86rem;">${escapeHtml(subtitle)}</p>` : ""}
+        <div class="member-contacts">
+          ${phone ? `<a href="tel:${escapeHtml(phone.replace(/\s+/g, ""))}">📞 ${escapeHtml(phone)}</a>` : ""}
+          ${email ? `<a href="mailto:${escapeHtml(email)}">✉ ${escapeHtml(email)}</a>` : ""}
+        </div>
+      </article>`;
   }
 
   // ---------- Public Renderers ----------
@@ -473,13 +857,13 @@
       )
       .join("");
 
-    // Recent Events on Home
+    // Prominent Recent Events right on Home page
     const allEvents = [];
     (siteData.eventYears || []).forEach((yg) => {
       (yg.events || []).forEach((ev) => allEvents.push({ year: yg.year, ...ev }));
     });
     allEvents.sort((a, b) => String(b.date).localeCompare(String(a.date)));
-    const recent = allEvents.slice(0, 2);
+    const recent = allEvents.slice(0, 4);
 
     $("homeRecentEvents").innerHTML = recent.length
       ? recent.map((ev) => renderEventCardHtml(ev)).join("")
@@ -490,73 +874,138 @@
     const committees = [...(siteData.committees || [])].sort((a, b) => b.year.localeCompare(a.year));
     const tabsEl = $("committeeYearTabs");
 
-    if (committees.length === 0) {
-      tabsEl.innerHTML = "";
-      $("committeeFolderBadge").textContent = "No committee folders";
-      $("committeeTitleHeading").textContent = "No Committees Added";
-      $("committeeGrid").innerHTML = `<div class="empty-state">No committee data yet. Add a year folder in the Admin Panel.</div>`;
+    if (
+      activeCommitteeView !== "general-members" &&
+      !committees.some((c) => c.year === activeCommitteeView)
+    ) {
+      activeCommitteeView = committees[0] ? committees[0].year : "general-members";
+    }
+
+    tabsEl.innerHTML =
+      committees
+        .map(
+          (c) => `
+        <button type="button" class="pill-btn ${c.year === activeCommitteeView ? "active" : ""}" data-committee-view="${escapeHtml(c.year)}">
+          ${escapeHtml(c.year)}
+        </button>`
+        )
+        .join("") +
+      `<button type="button" class="pill-btn ${activeCommitteeView === "general-members" ? "active" : ""}" data-committee-view="general-members">
+        General Members
+      </button>`;
+
+    const query = ($("committeeSearch").value || "").trim().toLowerCase();
+
+    // Permanent General Members view
+    if (activeCommitteeView === "general-members") {
+      const gm = siteData.generalMembers || { title: "Official General Members", folder: "assets/general-members", members: [] };
+      $("committeeDeptBar").classList.add("hidden");
+      $("committeeFolderBadge").textContent = `Folder: ${gm.folder || "assets/general-members"}`;
+      $("committeeTitleHeading").textContent = gm.title || "Official General Members";
+
+      const members = (gm.members || []).filter((m) => {
+        if (!query) return true;
+        return (
+          m.name.toLowerCase().includes(query) ||
+          (m.position || "").toLowerCase().includes(query) ||
+          (m.email || "").toLowerCase().includes(query)
+        );
+      });
+
+      $("committeeSectionsWrap").innerHTML = members.length
+        ? `<div class="cards-grid three-col">${members
+            .map((m) =>
+              renderPersonCardHtml({
+                photo: m.photo,
+                name: m.name,
+                badge: m.position || "Official General Member",
+                phone: m.phone,
+                email: m.email
+              })
+            )
+            .join("")}</div>`
+        : `<div class="empty-state">No matching general members found.</div>`;
       return;
     }
 
-    if (!committees.some((c) => c.year === activeCommitteeYear)) {
-      activeCommitteeYear = committees[0].year;
+    // Session Executive Committee with Secretarial Board + Teams
+    const selected = committees.find((c) => c.year === activeCommitteeView);
+    if (!selected) {
+      $("committeeDeptBar").classList.add("hidden");
+      $("committeeSectionsWrap").innerHTML = `<div class="empty-state">No committee sessions yet.</div>`;
+      return;
     }
 
-    tabsEl.innerHTML = committees
-      .map(
-        (c) => `
-      <button type="button" class="pill-btn ${c.year === activeCommitteeYear ? "active" : ""}" data-committee-year="${escapeHtml(c.year)}">
-        ${escapeHtml(c.year)}
-      </button>`
-      )
-      .join("");
+    const depts = selected.departments || [];
+    if (activeDepartmentSlug !== "all" && !depts.some((d) => d.slug === activeDepartmentSlug)) {
+      activeDepartmentSlug = "all";
+    }
 
-    const selected = committees.find((c) => c.year === activeCommitteeYear);
-    const query = ($("committeeSearch").value || "").trim().toLowerCase();
-    $("committeeFolderBadge").textContent = `Folder: ${selected.folder || `assets/committees/${selected.year}`}`;
+    $("committeeDeptBar").classList.remove("hidden");
+    $("committeeDeptTabs").innerHTML =
+      `<button type="button" class="pill-btn ${activeDepartmentSlug === "all" ? "active" : ""}" data-dept-filter="all">All Boards &amp; Teams</button>` +
+      depts
+        .map(
+          (d) => `
+        <button type="button" class="pill-btn ${activeDepartmentSlug === d.slug ? "active" : ""}" data-dept-filter="${escapeHtml(d.slug)}">
+          ${escapeHtml(d.name)}
+        </button>`
+        )
+        .join("");
+
+    $("committeeFolderBadge").textContent = `Folder: ${selected.folder}`;
     $("committeeTitleHeading").textContent = selected.title || `Executive Committee ${selected.year}`;
 
-    const members = (selected.members || []).filter((m) => {
-      if (!query) return true;
-      return (
-        m.name.toLowerCase().includes(query) ||
-        m.position.toLowerCase().includes(query) ||
-        (m.email || "").toLowerCase().includes(query)
-      );
-    });
+    const visibleDepts = depts.filter((d) =>
+      activeDepartmentSlug === "all" ? true : d.slug === activeDepartmentSlug
+    );
 
-    if (members.length === 0) {
-      $("committeeGrid").innerHTML = `<div class="empty-state">No matching committee members found for ${escapeHtml(selected.year)}.</div>`;
-      return;
-    }
+    const blocks = visibleDepts
+      .map((dept) => {
+        const members = (dept.members || []).filter((m) => {
+          if (!query) return true;
+          return (
+            m.name.toLowerCase().includes(query) ||
+            (m.position || "").toLowerCase().includes(query) ||
+            dept.name.toLowerCase().includes(query) ||
+            (m.email || "").toLowerCase().includes(query)
+          );
+        });
 
-    $("committeeGrid").innerHTML = members
-      .map((m) => {
-        const src = resolveMediaSrc(m.photo);
-        const initials = escapeHtml(
-          m.name
-            .split(/\s+/)
-            .slice(0, 2)
-            .map((p) => p[0] || "")
-            .join("")
-            .toUpperCase() || "M"
-        );
+        if (query && members.length === 0) return "";
+        const isBoard = dept.slug === "secretarial-board";
+
         return `
-      <article class="card member-card">
-        ${
-          src
-            ? `<img class="member-photo" src="${escapeHtml(src)}" alt="${escapeHtml(m.name)}" loading="lazy" />`
-            : `<div class="member-photo" style="display:grid;place-items:center;font-weight:700;font-size:1.5rem;color:var(--accent);">${initials}</div>`
-        }
-        <h3 class="member-name">${escapeHtml(m.name)}</h3>
-        <span class="member-role">${escapeHtml(m.position)}</span>
-        <div class="member-contacts">
-          ${m.phone ? `<a href="tel:${escapeHtml(m.phone.replace(/\s+/g, ""))}">📞 ${escapeHtml(m.phone)}</a>` : ""}
-          ${m.email ? `<a href="mailto:${escapeHtml(m.email)}">✉ ${escapeHtml(m.email)}</a>` : ""}
-        </div>
-      </article>`;
+        <div class="dept-section">
+          <div class="dept-header ${isBoard ? "secretarial" : ""}">
+            <h4>
+              ${escapeHtml(dept.name)}
+              ${isBoard ? `<span class="board-badge">Top Board</span>` : ""}
+            </h4>
+            <span class="folder-badge">${escapeHtml(dept.folder)}</span>
+          </div>
+          ${
+            members.length
+              ? `<div class="cards-grid three-col">${members
+                  .map((m) =>
+                    renderPersonCardHtml({
+                      photo: m.photo,
+                      name: m.name,
+                      badge: m.position,
+                      phone: m.phone,
+                      email: m.email
+                    })
+                  )
+                  .join("")}</div>`
+              : `<div class="empty-state">No members added to ${escapeHtml(dept.name)} yet.</div>`
+          }
+        </div>`;
       })
-      .join("");
+      .filter(Boolean);
+
+    $("committeeSectionsWrap").innerHTML = blocks.length
+      ? blocks.join("")
+      : `<div class="empty-state">No matching committee members found in ${escapeHtml(selected.year)}.</div>`;
   }
 
   function renderEventCardHtml(ev) {
@@ -625,6 +1074,122 @@
       : `<div class="empty-state">No events found matching your filter.</div>`;
   }
 
+  function renderTeachers() {
+    const t = siteData.teachers || { title: "Mechanical Department Teachers", folder: "assets/teachers", members: [] };
+    $("teachersTitle").textContent = t.title || "Mechanical Department Teachers";
+    $("teachersFolderBadge").textContent = `Folder: ${t.folder || "assets/teachers"}`;
+
+    const query = ($("teacherSearch").value || "").trim().toLowerCase();
+    const list = (t.members || []).filter((m) => {
+      if (!query) return true;
+      return (
+        m.name.toLowerCase().includes(query) ||
+        (m.designation || "").toLowerCase().includes(query) ||
+        (m.specialization || "").toLowerCase().includes(query)
+      );
+    });
+
+    $("teachersGrid").innerHTML = list.length
+      ? list
+          .map((m) =>
+            renderPersonCardHtml({
+              photo: m.photo,
+              name: m.name,
+              badge: m.designation,
+              subtitle: m.specialization,
+              phone: m.phone,
+              email: m.email
+            })
+          )
+          .join("")
+      : `<div class="empty-state">No teachers found matching your search.</div>`;
+  }
+
+  function renderAlumni() {
+    const al = siteData.alumni || { title: "Mechanical Engineering Alumni", folder: "assets/alumni", members: [], discussions: [] };
+    $("alumniTitle").textContent = al.title || "Mechanical Engineering Alumni";
+    $("alumniFolderBadge").textContent = `Folder: ${al.folder || "assets/alumni"}`;
+
+    const query = ($("alumniSearch").value || "").trim().toLowerCase();
+    const list = (al.members || []).filter((m) => {
+      if (!query) return true;
+      return (
+        m.name.toLowerCase().includes(query) ||
+        (m.batch || "").toLowerCase().includes(query) ||
+        (m.role || "").toLowerCase().includes(query)
+      );
+    });
+
+    $("alumniGrid").innerHTML = list.length
+      ? list
+          .map((m) =>
+            renderPersonCardHtml({
+              photo: m.photo,
+              name: m.name,
+              badge: m.batch,
+              subtitle: m.role,
+              phone: m.phone,
+              email: m.email
+            })
+          )
+          .join("")
+      : `<div class="empty-state">No alumni profiles found matching your search.</div>`;
+
+    // Render Alumni Textbox & Reply Board
+    const posts = al.discussions || [];
+    $("alumniDiscussionFeed").innerHTML = posts.length
+      ? posts
+          .map(
+            (post) => `
+        <article class="alumni-post">
+          <div class="alumni-post-head">
+            <div>
+              <strong>${escapeHtml(post.author)}</strong>
+              <span class="member-role" style="margin-left:0.4rem;">${escapeHtml(post.batchOrRole)}</span>
+            </div>
+            <span class="muted-text" style="font-size:0.8rem;">${escapeHtml(post.createdAt || "")}</span>
+          </div>
+          <p class="alumni-post-body">${escapeHtml(post.message)}</p>
+
+          <button type="button" class="btn btn-sm btn-outline" data-toggle-reply="${escapeHtml(post.id)}">
+            Reply (${(post.replies || []).length})
+          </button>
+
+          ${
+            (post.replies || []).length
+              ? `<div class="alumni-replies">
+                  ${(post.replies || [])
+                    .map(
+                      (rep) => `
+                    <div class="alumni-reply-item">
+                      <div class="alumni-post-head" style="margin-bottom:0.25rem;">
+                        <strong>${escapeHtml(rep.author)} <small class="muted-text">(${escapeHtml(rep.batchOrRole)})</small></strong>
+                        <span class="muted-text" style="font-size:0.75rem;">${escapeHtml(rep.createdAt || "")}</span>
+                      </div>
+                      <div>${escapeHtml(rep.message)}</div>
+                    </div>`
+                    )
+                    .join("")}
+                </div>`
+              : ""
+          }
+
+          <form class="reply-form hidden" id="replyForm-${escapeHtml(post.id)}" data-reply-form="${escapeHtml(post.id)}">
+            <div class="reply-form-row">
+              <input type="text" name="replyAuthor" required placeholder="Your Name" />
+              <input type="text" name="replyBatch" required placeholder="Batch / Role" />
+            </div>
+            <textarea name="replyMessage" rows="2" required placeholder="Write your reply..."></textarea>
+            <div>
+              <button type="submit" class="btn btn-sm btn-primary">Send Reply</button>
+            </div>
+          </form>
+        </article>`
+          )
+          .join("")
+      : `<div class="empty-state">No messages yet. Be the first to post in the Alumni Board!</div>`;
+  }
+
   function renderContact() {
     const ct = siteData.contact || {};
     $("mailtoFallback").href = `mailto:${ct.email || "contact@wumc.edu.bd"}`;
@@ -661,6 +1226,8 @@
     renderBrandAndHome();
     renderCommittee();
     renderEvents();
+    renderTeachers();
+    renderAlumni();
     renderContact();
     updateAdminHeaderBadge();
   }
@@ -784,6 +1351,10 @@
       renderAdminCommittees(container);
     } else if (activeAdminTab === "events") {
       renderAdminEvents(container);
+    } else if (activeAdminTab === "teachers") {
+      renderAdminTeachers(container);
+    } else if (activeAdminTab === "alumni") {
+      renderAdminAlumni(container);
     } else if (activeAdminTab === "home" && isSuperAdmin()) {
       renderAdminHome(container);
     } else if (activeAdminTab === "contact" && isSuperAdmin()) {
@@ -795,65 +1366,122 @@
     }
   }
 
-  // --- Admin Tab 1: Committees ---
+  // --- Admin Tab 1: Committees & General Members ---
   function renderAdminCommittees(container) {
     const years = [...(siteData.committees || [])].sort((a, b) => b.year.localeCompare(a.year));
-    if (!years.some((c) => c.year === activeCommitteeYear) && years.length > 0) {
-      activeCommitteeYear = years[0].year;
+    if (
+      adminCommitteeMode !== "general-members" &&
+      !years.some((c) => c.year === adminCommitteeMode)
+    ) {
+      adminCommitteeMode = years[0] ? years[0].year : "general-members";
     }
-    const selected = years.find((c) => c.year === activeCommitteeYear) || null;
+
+    const isGeneralMode = adminCommitteeMode === "general-members";
+    const selectedSession = isGeneralMode ? null : years.find((c) => c.year === adminCommitteeMode);
+    const departments = selectedSession ? selectedSession.departments || [] : [];
+
+    if (!isGeneralMode && departments.length > 0 && !departments.some((d) => d.id === adminSelectedDeptId)) {
+      adminSelectedDeptId = departments[0].id;
+    }
+    const selectedDept = isGeneralMode ? null : departments.find((d) => d.id === adminSelectedDeptId) || null;
+    const gm = siteData.generalMembers || { title: "Official General Members", folder: "assets/general-members", members: [] };
+
+    const targetFolder = isGeneralMode ? gm.folder : selectedDept ? selectedDept.folder : "";
+    const activeList = isGeneralMode ? gm.members || [] : selectedDept ? selectedDept.members || [] : [];
     const editMember =
-      editingMemberRef && selected && editingMemberRef.year === selected.year
-        ? (selected.members || []).find((m) => m.id === editingMemberRef.memberId)
+      editingMemberRef &&
+      editingMemberRef.mode === adminCommitteeMode &&
+      (isGeneralMode || editingMemberRef.deptId === selectedDept?.id)
+        ? activeList.find((m) => m.id === editingMemberRef.memberId)
         : null;
 
     container.innerHTML = `
       <div class="admin-grid">
         <div class="admin-panel-box">
-          <h4>Committee Year Folders</h4>
+          <h4>Sessions &amp; General Members</h4>
           <form id="addCommitteeYearForm" class="row-gap" style="margin-bottom:0.9rem;flex-wrap:wrap;">
-            <input type="text" id="newCommYear" placeholder="Year (e.g. 2027)" required style="flex:1;min-width:120px;background:var(--bg-soft);border:1px solid var(--border);color:var(--text);padding:0.55rem;border-radius:8px;" />
-            <input type="text" id="newCommTitle" placeholder="Title (optional)" style="flex:1.5;min-width:150px;background:var(--bg-soft);border:1px solid var(--border);color:var(--text);padding:0.55rem;border-radius:8px;" />
-            <button type="submit" class="btn btn-sm btn-primary">+ Add Year</button>
+            <input type="text" id="newCommYear" placeholder="Session (e.g. 2027-2028)" required style="flex:1;min-width:140px;background:var(--bg-soft);border:1px solid var(--border);color:var(--text);padding:0.55rem;border-radius:8px;" />
+            <input type="text" id="newCommTitle" placeholder="Title (optional)" style="flex:1.2;min-width:140px;background:var(--bg-soft);border:1px solid var(--border);color:var(--text);padding:0.55rem;border-radius:8px;" />
+            <button type="submit" class="btn btn-sm btn-primary">+ Add Session</button>
           </form>
 
-          <div class="admin-list">
+          <div class="admin-list" style="margin-bottom:1.1rem;">
             ${years
-              .map(
-                (c) => `
+              .map((c) => {
+                const count = (c.departments || []).reduce((sum, d) => sum + (d.members || []).length, 0);
+                return `
               <div class="admin-list-item">
                 <div>
                   <strong>${escapeHtml(c.year)} — ${escapeHtml(c.title)}</strong>
-                  <div class="muted-text" style="font-size:0.8rem;">📁 ${escapeHtml(c.folder)} · ${(c.members || []).length} members</div>
+                  <div class="muted-text" style="font-size:0.8rem;">📁 ${escapeHtml(c.folder)} · ${(c.departments || []).length} boards/teams · ${count} members</div>
                 </div>
                 <div class="row-gap">
-                  <button type="button" class="btn btn-sm ${c.year === activeCommitteeYear ? "btn-primary" : "btn-outline"}" data-adm-select-comm-year="${escapeHtml(c.year)}">Manage</button>
+                  <button type="button" class="btn btn-sm ${adminCommitteeMode === c.year ? "btn-primary" : "btn-outline"}" data-adm-select-comm-mode="${escapeHtml(c.year)}">Manage</button>
                   <button type="button" class="btn btn-sm btn-danger" data-adm-del-comm-year="${escapeHtml(c.year)}">Delete</button>
+                </div>
+              </div>`;
+              })
+              .join("")}
+
+            <div class="admin-list-item" style="border-color:var(--accent);">
+              <div>
+                <strong>Official General Members (Permanent)</strong>
+                <div class="muted-text" style="font-size:0.8rem;">📁 ${escapeHtml(gm.folder)} · ${(gm.members || []).length} members</div>
+              </div>
+              <button type="button" class="btn btn-sm ${isGeneralMode ? "btn-primary" : "btn-outline"}" data-adm-select-comm-mode="general-members">Manage</button>
+            </div>
+          </div>
+
+          ${
+            !isGeneralMode && selectedSession
+              ? `
+          <h4>Boards &amp; Teams in ${escapeHtml(selectedSession.year)}</h4>
+          <form id="addDeptForm" class="row-gap" style="margin-bottom:0.75rem;">
+            <input type="text" id="newDeptName" required placeholder="Add custom team folder..." style="flex:1;background:var(--bg-soft);border:1px solid var(--border);color:var(--text);padding:0.5rem;border-radius:8px;" />
+            <button type="submit" class="btn btn-sm btn-accent">+ Add Team</button>
+          </form>
+          <div class="admin-list">
+            ${departments
+              .map(
+                (d) => `
+              <div class="admin-list-item">
+                <div>
+                  <strong>${escapeHtml(d.name)}</strong>
+                  <div class="muted-text" style="font-size:0.78rem;">📁 ${escapeHtml(d.folder)} · ${(d.members || []).length} members</div>
+                </div>
+                <div class="row-gap">
+                  <button type="button" class="btn btn-sm ${selectedDept?.id === d.id ? "btn-primary" : "btn-outline"}" data-adm-select-dept="${escapeHtml(d.id)}">Select</button>
+                  <button type="button" class="btn btn-sm btn-danger" data-adm-del-dept="${escapeHtml(d.id)}">Delete</button>
                 </div>
               </div>`
               )
               .join("")}
-          </div>
+          </div>`
+              : ""
+          }
         </div>
 
         <div class="admin-panel-box">
-          <h4>${editMember ? "Edit Member" : "Add Committee Member"} ${selected ? `(${escapeHtml(selected.year)})` : ""}</h4>
+          <h4>
+            ${editMember ? "Edit Member" : "Add Member"} —
+            ${isGeneralMode ? "General Members" : selectedDept ? `${escapeHtml(selectedDept.name)} (${escapeHtml(selectedSession.year)})` : "Select Team"}
+          </h4>
           ${
-            !selected
-              ? `<p class="muted-text">Create a committee year folder first.</p>`
+            !targetFolder
+              ? `<p class="muted-text">Select or create a team folder first.</p>`
               : `
           <form id="committeeMemberForm">
             <div class="form-group">
               <label>Target Folder</label>
-              <input type="text" value="${escapeHtml(selected.folder)}" disabled />
+              <input type="text" value="${escapeHtml(targetFolder)}" disabled />
             </div>
             <div class="form-group">
               <label for="memName">Full Name</label>
               <input type="text" id="memName" required value="${escapeHtml(editMember ? editMember.name : "")}" placeholder="e.g. Rafiqul Islam" />
             </div>
             <div class="form-group">
-              <label for="memPos">Position</label>
-              <input type="text" id="memPos" required value="${escapeHtml(editMember ? editMember.position : "")}" placeholder="e.g. Vice President" />
+              <label for="memPos">${isGeneralMode ? "Role / Batch" : "Position"}</label>
+              <input type="text" id="memPos" required value="${escapeHtml(editMember ? editMember.position : isGeneralMode ? "Official General Member" : "")}" placeholder="e.g. Vice President" />
             </div>
             <div class="form-group">
               <label for="memPhone">Phone Number</label>
@@ -864,12 +1492,12 @@
               <input type="email" id="memEmail" required value="${escapeHtml(editMember ? editMember.email : "")}" placeholder="member@wumc.edu.bd" />
             </div>
             <div class="form-group">
-              <label for="memPhotoFile">Upload Photo (saved in ${escapeHtml(selected.folder)}/)</label>
+              <label for="memPhotoFile">Upload Photo (saved in ${escapeHtml(targetFolder)}/)</label>
               <input type="file" id="memPhotoFile" accept="image/*" />
             </div>
             <div class="form-group">
               <label for="memPhotoUrl">Or Photo Path / URL</label>
-              <input type="text" id="memPhotoUrl" value="${escapeHtml(editMember ? editMember.photo : "")}" placeholder="assets/committees/${escapeHtml(selected.year)}/photo.jpg" />
+              <input type="text" id="memPhotoUrl" value="${escapeHtml(editMember ? editMember.photo : "")}" placeholder="${escapeHtml(targetFolder)}/photo.jpg" />
             </div>
             <div class="form-actions">
               <button type="submit" class="btn btn-primary">${editMember ? "Update Member" : "Add Member"}</button>
@@ -880,14 +1508,11 @@
         </div>
       </div>
 
-      ${
-        selected
-          ? `
       <div class="admin-panel-box" style="margin-top:1.25rem;">
-        <h4>Members in ${escapeHtml(selected.year)} (${(selected.members || []).length})</h4>
+        <h4>Members in ${isGeneralMode ? "Official General Members" : selectedDept ? `${escapeHtml(selectedDept.name)} (${escapeHtml(selectedSession.year)})` : ""} (${activeList.length})</h4>
         <div class="admin-list">
-          ${(selected.members || []).length === 0 ? `<p class="muted-text">No members added for ${escapeHtml(selected.year)} yet.</p>` : ""}
-          ${(selected.members || [])
+          ${activeList.length === 0 ? `<p class="muted-text">No members added here yet.</p>` : ""}
+          ${activeList
             .map(
               (m) => `
             <div class="admin-list-item">
@@ -899,16 +1524,14 @@
                 </div>
               </div>
               <div class="row-gap">
-                <button type="button" class="btn btn-sm btn-outline" data-adm-edit-member="${escapeHtml(m.id)}" data-year="${escapeHtml(selected.year)}">Edit</button>
-                <button type="button" class="btn btn-sm btn-danger" data-adm-del-member="${escapeHtml(m.id)}" data-year="${escapeHtml(selected.year)}">Delete</button>
+                <button type="button" class="btn btn-sm btn-outline" data-adm-edit-member="${escapeHtml(m.id)}">Edit</button>
+                <button type="button" class="btn btn-sm btn-danger" data-adm-del-member="${escapeHtml(m.id)}">Delete</button>
               </div>
             </div>`
             )
             .join("")}
         </div>
-      </div>`
-          : ""
-      }
+      </div>
     `;
 
     $("addCommitteeYearForm").addEventListener("submit", async (e) => {
@@ -917,18 +1540,43 @@
       const title = $("newCommTitle").value.trim() || `Executive Committee ${yr}`;
       if (!yr) return;
       if (siteData.committees.some((c) => c.year === yr)) {
-        showToast(`Committee year ${yr} already exists.`);
+        showToast(`Committee session ${yr} already exists.`);
         return;
       }
+      const depts = createDefaultDepartmentsForSession(yr);
       siteData.committees.push({
         year: yr,
         title,
         folder: `assets/committees/${slugify(yr)}`,
-        members: []
+        departments: depts
       });
-      activeCommitteeYear = yr;
-      await persistAndRefresh(`Added committee folder ${yr}.`);
+      adminCommitteeMode = yr;
+      adminSelectedDeptId = depts[0].id;
+      await persistAndRefresh(`Created session ${yr} with Secretarial Board & all team folders.`);
     });
+
+    if ($("addDeptForm")) {
+      $("addDeptForm").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const name = $("newDeptName").value.trim();
+        if (!name || !selectedSession) return;
+        const slug = slugify(name);
+        if (selectedSession.departments.some((d) => d.slug === slug)) {
+          showToast(`Team "${name}" already exists in ${selectedSession.year}.`);
+          return;
+        }
+        const newDept = {
+          id: `dept-${slug}-${Date.now().toString(36)}`,
+          name,
+          slug,
+          folder: `${selectedSession.folder}/${slug}`,
+          members: []
+        };
+        selectedSession.departments.push(newDept);
+        adminSelectedDeptId = newDept.id;
+        await persistAndRefresh(`Added team folder "${name}".`);
+      });
+    }
 
     if ($("committeeMemberForm")) {
       $("committeeMemberForm").addEventListener("submit", async (e) => {
@@ -936,10 +1584,10 @@
         const file = $("memPhotoFile").files[0];
         let photo = $("memPhotoUrl").value.trim();
         if (file) {
-          photo = await storeUploadedFile(selected.folder, file);
+          photo = await storeUploadedFile(targetFolder, file);
         }
         const memberObj = {
-          id: editMember ? editMember.id : `m-${selected.year}-${Date.now().toString(36)}`,
+          id: editMember ? editMember.id : `m-${Date.now().toString(36)}`,
           name: $("memName").value.trim(),
           position: $("memPos").value.trim(),
           phone: $("memPhone").value.trim(),
@@ -948,13 +1596,13 @@
         };
 
         if (editMember) {
-          const idx = selected.members.findIndex((m) => m.id === editMember.id);
-          if (idx >= 0) selected.members[idx] = memberObj;
+          const idx = activeList.findIndex((m) => m.id === editMember.id);
+          if (idx >= 0) activeList[idx] = memberObj;
           editingMemberRef = null;
           await persistAndRefresh("Member updated.");
         } else {
-          selected.members.push(memberObj);
-          await persistAndRefresh("Member added to " + selected.year + ".");
+          activeList.push(memberObj);
+          await persistAndRefresh("Member added.");
         }
       });
     }
@@ -970,8 +1618,7 @@
   // --- Admin Tab 2: Events & Media Archive ---
   function renderAdminEvents(container) {
     const years = [...(siteData.eventYears || [])].sort((a, b) => b.year.localeCompare(a.year));
-    const currentYear =
-      editingEventRef?.year || (years[0] ? years[0].year : "2026");
+    const currentYear = editingEventRef?.year || (years[0] ? years[0].year : "2026");
 
     let editEv = null;
     if (editingEventRef) {
@@ -1202,7 +1849,247 @@
     }
   }
 
-  // --- Admin Tab 3: Home Page (Super Admin only) ---
+  // --- Admin Tab 3: Teachers ---
+  function renderAdminTeachers(container) {
+    const t = siteData.teachers || { title: "Mechanical Department Teachers", folder: "assets/teachers", members: [] };
+    const editTeacher = editingTeacherId ? t.members.find((m) => m.id === editingTeacherId) : null;
+
+    container.innerHTML = `
+      <div class="admin-grid">
+        <div class="admin-panel-box">
+          <h4>${editTeacher ? "Edit Teacher" : "Add Mechanical Department Teacher"}</h4>
+          <form id="teacherForm">
+            <div class="form-group">
+              <label>Folder</label>
+              <input type="text" value="${escapeHtml(t.folder)}" disabled />
+            </div>
+            <div class="form-group">
+              <label for="tchName">Full Name</label>
+              <input type="text" id="tchName" required value="${escapeHtml(editTeacher ? editTeacher.name : "")}" placeholder="e.g. Dr. Mahbubur Rahman" />
+            </div>
+            <div class="form-group">
+              <label for="tchDesig">Designation</label>
+              <input type="text" id="tchDesig" required value="${escapeHtml(editTeacher ? editTeacher.designation : "")}" placeholder="e.g. Associate Professor" />
+            </div>
+            <div class="form-group">
+              <label for="tchSpec">Specialization / Role</label>
+              <input type="text" id="tchSpec" value="${escapeHtml(editTeacher ? editTeacher.specialization : "")}" placeholder="e.g. CAD/CAM & Robotics" />
+            </div>
+            <div class="form-group">
+              <label for="tchPhone">Phone</label>
+              <input type="text" id="tchPhone" value="${escapeHtml(editTeacher ? editTeacher.phone : "")}" placeholder="+880 17..." />
+            </div>
+            <div class="form-group">
+              <label for="tchEmail">Email</label>
+              <input type="email" id="tchEmail" value="${escapeHtml(editTeacher ? editTeacher.email : "")}" placeholder="teacher@wumc.edu.bd" />
+            </div>
+            <div class="form-group">
+              <label for="tchPhotoFile">Upload Photo (saved in ${escapeHtml(t.folder)}/)</label>
+              <input type="file" id="tchPhotoFile" accept="image/*" />
+            </div>
+            <div class="form-group">
+              <label for="tchPhotoUrl">Or Photo Path / URL</label>
+              <input type="text" id="tchPhotoUrl" value="${escapeHtml(editTeacher ? editTeacher.photo : "")}" placeholder="assets/teachers/teacher.jpg" />
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">${editTeacher ? "Update Teacher" : "Add Teacher"}</button>
+              ${editTeacher ? `<button type="button" class="btn btn-outline" id="cancelEditTeacher">Cancel</button>` : ""}
+            </div>
+          </form>
+        </div>
+
+        <div class="admin-panel-box">
+          <h4>Teachers List (${(t.members || []).length})</h4>
+          <div class="admin-list">
+            ${(t.members || []).length === 0 ? `<p class="muted-text">No teachers added yet.</p>` : ""}
+            ${(t.members || [])
+              .map(
+                (m) => `
+              <div class="admin-list-item">
+                <div class="row-gap">
+                  ${m.photo ? `<img class="admin-thumb" src="${escapeHtml(resolveMediaSrc(m.photo))}" alt="${escapeHtml(m.name)}" />` : ""}
+                  <div>
+                    <strong>${escapeHtml(m.name)}</strong>
+                    <div class="muted-text" style="font-size:0.82rem;">${escapeHtml(m.designation)}</div>
+                  </div>
+                </div>
+                <div class="row-gap">
+                  <button type="button" class="btn btn-sm btn-outline" data-adm-edit-teacher="${escapeHtml(m.id)}">Edit</button>
+                  <button type="button" class="btn btn-sm btn-danger" data-adm-del-teacher="${escapeHtml(m.id)}">Delete</button>
+                </div>
+              </div>`
+              )
+              .join("")}
+          </div>
+        </div>
+      </div>
+    `;
+
+    $("teacherForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const file = $("tchPhotoFile").files[0];
+      let photo = $("tchPhotoUrl").value.trim();
+      if (file) {
+        photo = await storeUploadedFile(t.folder, file);
+      }
+      const obj = {
+        id: editTeacher ? editTeacher.id : `tch-${Date.now().toString(36)}`,
+        name: $("tchName").value.trim(),
+        designation: $("tchDesig").value.trim(),
+        specialization: $("tchSpec").value.trim(),
+        phone: $("tchPhone").value.trim(),
+        email: $("tchEmail").value.trim(),
+        photo
+      };
+      if (editTeacher) {
+        const idx = t.members.findIndex((x) => x.id === editTeacher.id);
+        if (idx >= 0) t.members[idx] = obj;
+        editingTeacherId = null;
+        await persistAndRefresh("Teacher updated.");
+      } else {
+        t.members.push(obj);
+        await persistAndRefresh("Teacher added.");
+      }
+    });
+
+    if ($("cancelEditTeacher")) {
+      $("cancelEditTeacher").addEventListener("click", () => {
+        editingTeacherId = null;
+        renderAdminTab();
+      });
+    }
+  }
+
+  // --- Admin Tab 4: Alumni & Discussion Moderation ---
+  function renderAdminAlumni(container) {
+    const al = siteData.alumni || { title: "Mechanical Engineering Alumni", folder: "assets/alumni", members: [], discussions: [] };
+    const editAl = editingAlumniId ? al.members.find((m) => m.id === editingAlumniId) : null;
+
+    container.innerHTML = `
+      <div class="admin-grid">
+        <div class="admin-panel-box">
+          <h4>${editAl ? "Edit Alumni Profile" : "Add Alumni Profile"}</h4>
+          <form id="alumniForm">
+            <div class="form-group">
+              <label>Folder</label>
+              <input type="text" value="${escapeHtml(al.folder)}" disabled />
+            </div>
+            <div class="form-group">
+              <label for="alName">Full Name</label>
+              <input type="text" id="alName" required value="${escapeHtml(editAl ? editAl.name : "")}" placeholder="e.g. Engr. Shakib Al Mahmud" />
+            </div>
+            <div class="form-group">
+              <label for="alBatch">Batch / Graduation Year</label>
+              <input type="text" id="alBatch" required value="${escapeHtml(editAl ? editAl.batch : "")}" placeholder="e.g. ME Batch 42 (Graduated 2022)" />
+            </div>
+            <div class="form-group">
+              <label for="alRole">Current Position &amp; Company</label>
+              <input type="text" id="alRole" required value="${escapeHtml(editAl ? editAl.role : "")}" placeholder="e.g. Mechanical Engineer, ABC Corp" />
+            </div>
+            <div class="form-group">
+              <label for="alPhone">Phone</label>
+              <input type="text" id="alPhone" value="${escapeHtml(editAl ? editAl.phone : "")}" placeholder="+880 17..." />
+            </div>
+            <div class="form-group">
+              <label for="alEmail">Email</label>
+              <input type="email" id="alEmail" value="${escapeHtml(editAl ? editAl.email : "")}" placeholder="alumni@wumc.edu.bd" />
+            </div>
+            <div class="form-group">
+              <label for="alPhotoFile">Upload Photo (saved in ${escapeHtml(al.folder)}/)</label>
+              <input type="file" id="alPhotoFile" accept="image/*" />
+            </div>
+            <div class="form-group">
+              <label for="alPhotoUrl">Or Photo Path / URL</label>
+              <input type="text" id="alPhotoUrl" value="${escapeHtml(editAl ? editAl.photo : "")}" placeholder="assets/alumni/alumni.jpg" />
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">${editAl ? "Update Alumni" : "Add Alumni"}</button>
+              ${editAl ? `<button type="button" class="btn btn-outline" id="cancelEditAlumni">Cancel</button>` : ""}
+            </div>
+          </form>
+        </div>
+
+        <div class="admin-panel-box">
+          <h4>Alumni Directory (${(al.members || []).length})</h4>
+          <div class="admin-list" style="margin-bottom:1.25rem;">
+            ${(al.members || []).length === 0 ? `<p class="muted-text">No alumni added yet.</p>` : ""}
+            ${(al.members || [])
+              .map(
+                (m) => `
+              <div class="admin-list-item">
+                <div class="row-gap">
+                  ${m.photo ? `<img class="admin-thumb" src="${escapeHtml(resolveMediaSrc(m.photo))}" alt="${escapeHtml(m.name)}" />` : ""}
+                  <div>
+                    <strong>${escapeHtml(m.name)}</strong>
+                    <div class="muted-text" style="font-size:0.82rem;">${escapeHtml(m.batch)}</div>
+                  </div>
+                </div>
+                <div class="row-gap">
+                  <button type="button" class="btn btn-sm btn-outline" data-adm-edit-alumni="${escapeHtml(m.id)}">Edit</button>
+                  <button type="button" class="btn btn-sm btn-danger" data-adm-del-alumni="${escapeHtml(m.id)}">Delete</button>
+                </div>
+              </div>`
+              )
+              .join("")}
+          </div>
+
+          <h4>Alumni Textbox Posts (${(al.discussions || []).length})</h4>
+          <div class="admin-list">
+            ${(al.discussions || []).length === 0 ? `<p class="muted-text">No discussion posts yet.</p>` : ""}
+            ${(al.discussions || [])
+              .map(
+                (p) => `
+              <div class="admin-list-item" style="align-items:flex-start;">
+                <div>
+                  <strong>${escapeHtml(p.author)}</strong> <span class="muted-text">(${escapeHtml(p.batchOrRole)})</span>
+                  <div style="font-size:0.86rem;margin-top:0.25rem;">${escapeHtml(p.message)}</div>
+                  <div class="muted-text" style="font-size:0.78rem;">${(p.replies || []).length} replies · ${escapeHtml(p.createdAt)}</div>
+                </div>
+                <button type="button" class="btn btn-sm btn-danger" data-adm-del-al-post="${escapeHtml(p.id)}">Delete</button>
+              </div>`
+              )
+              .join("")}
+          </div>
+        </div>
+      </div>
+    `;
+
+    $("alumniForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const file = $("alPhotoFile").files[0];
+      let photo = $("alPhotoUrl").value.trim();
+      if (file) {
+        photo = await storeUploadedFile(al.folder, file);
+      }
+      const obj = {
+        id: editAl ? editAl.id : `al-${Date.now().toString(36)}`,
+        name: $("alName").value.trim(),
+        batch: $("alBatch").value.trim(),
+        role: $("alRole").value.trim(),
+        phone: $("alPhone").value.trim(),
+        email: $("alEmail").value.trim(),
+        photo
+      };
+      if (editAl) {
+        const idx = al.members.findIndex((x) => x.id === editAl.id);
+        if (idx >= 0) al.members[idx] = obj;
+        editingAlumniId = null;
+        await persistAndRefresh("Alumni profile updated.");
+      } else {
+        al.members.push(obj);
+        await persistAndRefresh("Alumni profile added.");
+      }
+    });
+
+    if ($("cancelEditAlumni")) {
+      $("cancelEditAlumni").addEventListener("click", () => {
+        editingAlumniId = null;
+        renderAdminTab();
+      });
+    }
+  }
+
+  // --- Admin Tab 5: Home Page (Super Admin only) ---
   function renderAdminHome(container) {
     const c = siteData.club;
     container.innerHTML = `
@@ -1286,7 +2173,7 @@
     });
   }
 
-  // --- Admin Tab 4: Contact & Inbox (Super Admin only) ---
+  // --- Admin Tab 6: Contact & Inbox (Super Admin only) ---
   function renderAdminContact(container) {
     const ct = siteData.contact || {};
     const inquiries = siteData.inquiries || [];
@@ -1346,7 +2233,7 @@
     });
   }
 
-  // --- Admin Tab 5: Users & Roles (Super Admin only) ---
+  // --- Admin Tab 7: Users & Roles (Super Admin only) ---
   function renderAdminUsers(container) {
     container.innerHTML = `
       <div class="admin-grid">
@@ -1364,7 +2251,7 @@
             <div class="form-group">
               <label for="uRole">Role</label>
               <select id="uRole">
-                <option value="Content Editor">Content Editor (Committees &amp; Events)</option>
+                <option value="Content Editor">Content Editor (Committees, Teachers, Alumni &amp; Events)</option>
                 <option value="Super Admin">Super Admin (Full Control)</option>
               </select>
             </div>
@@ -1426,7 +2313,7 @@
     });
   }
 
-  // --- Admin Tab 6: Publish to GitHub Pages / Export ---
+  // --- Admin Tab 8: Publish to GitHub Pages / Export ---
   async function renderAdminPublish(container) {
     const ghCfg = JSON.parse(localStorage.getItem(LOCAL_GH_KEY) || "{}");
     const pendingMedia = await dbGetAllMedia();
@@ -1443,7 +2330,7 @@
           <form id="githubPublishForm">
             <div class="form-group">
               <label for="ghRepo">GitHub Repository (owner/repo)</label>
-              <input type="text" id="ghRepo" required value="${escapeHtml(ghCfg.repo || "")}" placeholder="username/wumc-website" />
+              <input type="text" id="ghRepo" required value="${escapeHtml(ghCfg.repo || "")}" placeholder="aburayhanshafi/world-university-mechanical-clube" />
             </div>
             <div class="form-group">
               <label for="ghBranch">Branch</label>
@@ -1499,14 +2386,12 @@
       statusEl.textContent = "Publishing to GitHub...";
 
       try {
-        // 1. Upload pending media files into their exact folder paths
         const mediaFiles = await dbGetAllMedia();
         for (const item of mediaFiles) {
           const b64 = await fileToBase64(item.blob);
           await githubUpsertFile(repo, branch, token, item.path, b64, `Upload ${item.path}`);
         }
 
-        // 2. Upload data/site-data.json
         const jsonString = JSON.stringify(siteData, null, 2);
         const jsonB64 = await fileToBase64(new Blob([jsonString], { type: "application/json" }));
         await githubUpsertFile(repo, branch, token, "data/site-data.json", jsonB64, "Update WUMC site data via Admin Panel");
@@ -1545,7 +2430,7 @@
       try {
         const parsed = JSON.parse(await file.text());
         if (!parsed.club || !parsed.committees) throw new Error("Invalid site-data.json format");
-        siteData = parsed;
+        siteData = normalizeSiteData(parsed);
         await persistAndRefresh("Imported site-data.json successfully.");
       } catch (err) {
         showToast("Import failed: " + err.message);
@@ -1590,7 +2475,6 @@
 
   // ---------- Global Event Delegation ----------
   function bindEvents() {
-    // Navigation links
     document.addEventListener("click", async (e) => {
       const navTarget = e.target.closest("[data-nav]");
       if (navTarget) {
@@ -1599,9 +2483,17 @@
         return;
       }
 
-      const commYrBtn = e.target.closest("[data-committee-year]");
-      if (commYrBtn) {
-        activeCommitteeYear = commYrBtn.dataset.committeeYear;
+      const commViewBtn = e.target.closest("[data-committee-view]");
+      if (commViewBtn) {
+        activeCommitteeView = commViewBtn.dataset.committeeView;
+        activeDepartmentSlug = "all";
+        renderCommittee();
+        return;
+      }
+
+      const deptFilterBtn = e.target.closest("[data-dept-filter]");
+      if (deptFilterBtn) {
+        activeDepartmentSlug = deptFilterBtn.dataset.deptFilter;
         renderCommittee();
         return;
       }
@@ -1637,6 +2529,13 @@
         return;
       }
 
+      const toggleReplyBtn = e.target.closest("[data-toggle-reply]");
+      if (toggleReplyBtn) {
+        const form = $(`replyForm-${toggleReplyBtn.dataset.toggleReply}`);
+        if (form) form.classList.toggle("hidden");
+        return;
+      }
+
       const adminTabBtn = e.target.closest("[data-admin-tab]");
       if (adminTabBtn) {
         activeAdminTab = adminTabBtn.dataset.adminTab;
@@ -1644,10 +2543,11 @@
         return;
       }
 
-      // Admin actions
-      const selCommYr = e.target.closest("[data-adm-select-comm-year]");
-      if (selCommYr) {
-        activeCommitteeYear = selCommYr.dataset.admSelectCommYear;
+      // Admin Committee actions
+      const selCommMode = e.target.closest("[data-adm-select-comm-mode]");
+      if (selCommMode) {
+        adminCommitteeMode = selCommMode.dataset.admSelectCommMode;
+        adminSelectedDeptId = null;
         editingMemberRef = null;
         renderAdminTab();
         return;
@@ -1657,27 +2557,92 @@
       if (delCommYr) {
         const yr = delCommYr.dataset.admDelCommYear;
         siteData.committees = siteData.committees.filter((c) => c.year !== yr);
-        await persistAndRefresh(`Deleted committee year ${yr}.`);
+        await persistAndRefresh(`Deleted committee session ${yr}.`);
+        return;
+      }
+
+      const selDept = e.target.closest("[data-adm-select-dept]");
+      if (selDept) {
+        adminSelectedDeptId = selDept.dataset.admSelectDept;
+        editingMemberRef = null;
+        renderAdminTab();
+        return;
+      }
+
+      const delDept = e.target.closest("[data-adm-del-dept]");
+      if (delDept) {
+        const sess = siteData.committees.find((c) => c.year === adminCommitteeMode);
+        if (sess) {
+          sess.departments = (sess.departments || []).filter((d) => d.id !== delDept.dataset.admDelDept);
+          if (adminSelectedDeptId === delDept.dataset.admDelDept) adminSelectedDeptId = null;
+          await persistAndRefresh("Team deleted.");
+        }
         return;
       }
 
       const editMemBtn = e.target.closest("[data-adm-edit-member]");
       if (editMemBtn) {
-        editingMemberRef = { year: editMemBtn.dataset.year, memberId: editMemBtn.dataset.admEditMember };
+        editingMemberRef = {
+          mode: adminCommitteeMode,
+          deptId: adminSelectedDeptId,
+          memberId: editMemBtn.dataset.admEditMember
+        };
         renderAdminTab();
         return;
       }
 
       const delMemBtn = e.target.closest("[data-adm-del-member]");
       if (delMemBtn) {
-        const c = siteData.committees.find((x) => x.year === delMemBtn.dataset.year);
-        if (c) {
-          c.members = c.members.filter((m) => m.id !== delMemBtn.dataset.admDelMember);
-          await persistAndRefresh("Member removed.");
+        const memId = delMemBtn.dataset.admDelMember;
+        if (adminCommitteeMode === "general-members") {
+          siteData.generalMembers.members = siteData.generalMembers.members.filter((m) => m.id !== memId);
+        } else {
+          const sess = siteData.committees.find((c) => c.year === adminCommitteeMode);
+          const dept = sess?.departments?.find((d) => d.id === adminSelectedDeptId);
+          if (dept) dept.members = dept.members.filter((m) => m.id !== memId);
         }
+        await persistAndRefresh("Member removed.");
         return;
       }
 
+      // Admin Teacher actions
+      const editTchBtn = e.target.closest("[data-adm-edit-teacher]");
+      if (editTchBtn) {
+        editingTeacherId = editTchBtn.dataset.admEditTeacher;
+        renderAdminTab();
+        return;
+      }
+
+      const delTchBtn = e.target.closest("[data-adm-del-teacher]");
+      if (delTchBtn) {
+        siteData.teachers.members = siteData.teachers.members.filter((t) => t.id !== delTchBtn.dataset.admDelTeacher);
+        await persistAndRefresh("Teacher removed.");
+        return;
+      }
+
+      // Admin Alumni actions
+      const editAlBtn = e.target.closest("[data-adm-edit-alumni]");
+      if (editAlBtn) {
+        editingAlumniId = editAlBtn.dataset.admEditAlumni;
+        renderAdminTab();
+        return;
+      }
+
+      const delAlBtn = e.target.closest("[data-adm-del-alumni]");
+      if (delAlBtn) {
+        siteData.alumni.members = siteData.alumni.members.filter((a) => a.id !== delAlBtn.dataset.admDelAlumni);
+        await persistAndRefresh("Alumni profile removed.");
+        return;
+      }
+
+      const delAlPostBtn = e.target.closest("[data-adm-del-al-post]");
+      if (delAlPostBtn) {
+        siteData.alumni.discussions = siteData.alumni.discussions.filter((p) => p.id !== delAlPostBtn.dataset.admDelAlPost);
+        await persistAndRefresh("Discussion post deleted.");
+        return;
+      }
+
+      // Admin Events actions
       const delEvYr = e.target.closest("[data-adm-del-ev-year]");
       if (delEvYr) {
         const yr = delEvYr.dataset.admDelEvYear;
@@ -1742,6 +2707,43 @@
       }
     });
 
+    // Alumni Post & Reply submissions
+    $("alumniPostForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      siteData.alumni.discussions.unshift({
+        id: `al-post-${Date.now().toString(36)}`,
+        author: $("alPostAuthor").value.trim(),
+        batchOrRole: $("alPostBatch").value.trim(),
+        message: $("alPostMessage").value.trim(),
+        createdAt: new Date().toISOString().slice(0, 10),
+        replies: []
+      });
+      await saveLocalSiteData();
+      e.target.reset();
+      renderAlumni();
+      showToast("Posted to Alumni Board.");
+    });
+
+    document.addEventListener("submit", async (e) => {
+      const replyForm = e.target.closest("[data-reply-form]");
+      if (!replyForm) return;
+      e.preventDefault();
+      const postId = replyForm.dataset.replyForm;
+      const post = (siteData.alumni.discussions || []).find((p) => p.id === postId);
+      if (!post) return;
+      post.replies = post.replies || [];
+      post.replies.push({
+        id: `al-rep-${Date.now().toString(36)}`,
+        author: replyForm.elements.replyAuthor.value.trim(),
+        batchOrRole: replyForm.elements.replyBatch.value.trim(),
+        message: replyForm.elements.replyMessage.value.trim(),
+        createdAt: new Date().toISOString().slice(0, 10)
+      });
+      await saveLocalSiteData();
+      renderAlumni();
+      showToast("Reply posted.");
+    });
+
     // Mobile menu
     $("menuToggle").addEventListener("click", () => {
       const nav = $("mainNav");
@@ -1752,6 +2754,8 @@
     // Searches
     $("committeeSearch").addEventListener("input", renderCommittee);
     $("eventSearch").addEventListener("input", renderEvents);
+    $("teacherSearch").addEventListener("input", renderTeachers);
+    $("alumniSearch").addEventListener("input", renderAlumni);
 
     // Contact form
     $("contactForm").addEventListener("submit", async (e) => {
